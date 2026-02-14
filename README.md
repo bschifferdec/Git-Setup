@@ -1,2 +1,2 @@
 # Git-Setup
-setup for 320
+Repository for git setup, Baden Schifferdecker
